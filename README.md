@@ -15,9 +15,9 @@ Site estático (HTML, CSS e JS). Ainda não publicado — o repositório e o dep
 
 | Constante | Placeholder | Onde aparece |
 |---|---|---|
-| `CHECKOUT.COMPLETO` | `#oferta` | botão do Pacote Completo |
+| `CHECKOUT.COMPLETO` | `https://app.mivvo.com.br/checkout/01a23403-0d43-7e78-8a16-6e5620013c54` | botão do Pacote Completo |
 
-Cole a URL completa do checkout (Mivvo ou outra plataforma) no lugar dos placeholders. Os parâmetros `utm_source`, `utm_medium`, `utm_campaign`, `utm_content`, `utm_term`, `src` e `sck` da URL atual são repassados automaticamente quando o checkout for uma URL `http(s)`.
+O link da Mivvo do Completo já está em `funnel.js`. Os parâmetros `utm_source`, `utm_medium`, `utm_campaign`, `utm_content`, `utm_term`, `src` e `sck` da URL atual são repassados automaticamente quando o checkout for uma URL `http(s)`.
 
 Exemplo:
 

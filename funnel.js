@@ -5,7 +5,7 @@
    substitua os placeholders pelas URLs completas.
    ===================================================== */
 var CHECKOUT = {
-  COMPLETO: "#oferta"   // Pacote Completo R$ 47,90
+  COMPLETO: "https://app.mivvo.com.br/checkout/01a23403-0d43-7e78-8a16-6e5620013c54"   // Pacote Completo R$ 47,90
 };
 
 (function () {
