@@ -8,8 +8,8 @@ Site estático (HTML, CSS e JS). Ainda não publicado — o repositório e o dep
 
 - `index.html` — página completa, seção a seção
 - `styles.css` — visual (preto, dourado `#F0C000`, branco, vermelho de dor, verde de confirmação)
-- `funnel.js` — links de checkout, WhatsApp, UTMs e `InitiateCheckout`
-- `img/` — 25 imagens da página (não existe `img-24`) + imagem de compartilhamento (`og.jpg`)
+- `funnel.js` — links de checkout, UTMs e `InitiateCheckout`
+- `img/` — 24 imagens da página (não existem `img-24` nem o ícone de WhatsApp `img-26`, removido até haver número) + imagem de compartilhamento (`og.jpg`)
 
 ## Links de checkout (trocar SÓ em `funnel.js`, no topo)
 
@@ -28,10 +28,6 @@ var CHECKOUT = {
   COMPLETO: "https://app.mivvo.com.br/checkout/COLE_O_ID_DO_COMPLETO"
 };
 ```
-
-## WhatsApp
-
-O número ainda não foi definido. Em `funnel.js`, preencha `WHATSAPP_NUMBER` com DDI+DDD+número (só dígitos). A mensagem pré-preenchida já identifica o produto.
 
 ## Meta Pixel
 

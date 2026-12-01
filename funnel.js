@@ -9,11 +9,6 @@ var CHECKOUT = {
   COMPLETO: "#oferta"   // Pacote Completo R$ 27,90
 };
 
-/* Cole o número com DDI (só dígitos), ex.: 5511999999999
-   A mensagem pré-preenchida identifica o produto. */
-var WHATSAPP_NUMBER = "";
-var WHATSAPP_TEXT = "Olá! Vim pela página do Quadro Fechado Pro e quero tirar uma dúvida.";
-
 (function () {
   var UTM_KEYS = [
     "utm_source",
@@ -72,14 +67,5 @@ var WHATSAPP_TEXT = "Olá! Vim pela página do Quadro Fechado Pro e quero tirar 
       target.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
       if (history.replaceState) history.replaceState(null, "", "#oferta");
     });
-  });
-
-  var waLink = "";
-  if (WHATSAPP_NUMBER) {
-    waLink = "https://wa.me/" + String(WHATSAPP_NUMBER).replace(/\D/g, "") +
-      "?text=" + encodeURIComponent(WHATSAPP_TEXT);
-  }
-  document.querySelectorAll("[data-whatsapp]").forEach(function (a) {
-    if (waLink) a.setAttribute("href", waLink);
   });
 })();

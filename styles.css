@@ -143,13 +143,6 @@ section.bleed{padding-left:0;padding-right:0}
 .hero-cta .btn-wrap{margin-top:8px;margin-left:0}
 .c .btn-wrap,.btn-wrap.c{margin-left:auto;margin-right:auto}
 .micro{font-size:13px;color:var(--mut);text-align:center;margin-top:10px}
-.btn-wa{
-  background:#25D366;
-  color:#063;
-  box-shadow:0 8px 24px rgba(37,211,102,.28);
-}
-.btn-wa:hover{background:#2EE26F;box-shadow:0 12px 32px rgba(37,211,102,.4)}
-
 /* —— Fotos e artes —— */
 .photo{margin:0}
 .photo img,.hero-photo img{
@@ -386,15 +379,7 @@ details[open] summary:after{content:"–"}
 summary:focus-visible{outline:2px solid var(--dourado);outline-offset:2px;border-radius:4px}
 details p{color:var(--mut);padding:0 0 16px;font-size:15px}
 
-/* —— WhatsApp e rodapé —— */
-.wa-icon{width:160px;margin:0 auto 18px}
-.wa-icon img{
-  width:160px;
-  height:auto;
-  border-radius:16px;
-  box-shadow:0 12px 32px rgba(0,0,0,.4);
-}
-.close{padding:72px 0}
+/* —— Rodapé —— */
 footer{
   padding:28px 0 36px;
   text-align:center;
