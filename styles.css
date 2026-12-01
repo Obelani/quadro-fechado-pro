@@ -154,9 +154,17 @@ section.bleed{padding-left:0;padding-right:0}
   justify-content:center;
   align-items:center;
 }
-.hero-photo video{
+.hero-player{
+  position:relative;
   width:100%;
   max-width:340px;
+  margin:0 auto;
+}
+@media(min-width:860px){
+  .hero-player{max-width:360px}
+}
+.hero-photo video{
+  width:100%;
   height:auto;
   display:block;
   background:#0A1020;
@@ -164,9 +172,36 @@ section.bleed{padding-left:0;padding-right:0}
   aspect-ratio:9/16;
   object-fit:cover;
 }
-@media(min-width:860px){
-  .hero-photo video{max-width:360px}
+.hero-play{
+  position:absolute;
+  inset:0;
+  margin:auto;
+  width:92px;
+  height:92px;
+  border:0;
+  border-radius:50%;
+  background:var(--dourado);
+  color:#111;
+  cursor:pointer;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  box-shadow:0 10px 32px rgba(0,0,0,.45),0 0 0 10px rgba(240,192,0,.28);
+  transition:transform .15s,box-shadow .15s,background .15s;
+  z-index:2;
 }
+.hero-play:hover{background:var(--dourado-suave);transform:scale(1.06);box-shadow:0 12px 36px rgba(0,0,0,.5),0 0 0 12px rgba(240,192,0,.35)}
+.hero-play:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.hero-play-icon{
+  display:block;
+  width:0;
+  height:0;
+  border-style:solid;
+  border-width:16px 0 16px 28px;
+  border-color:transparent transparent transparent #111;
+  margin-left:6px;
+}
+.hero-player.is-playing .hero-play{display:none}
 .hero-photo img{border:1px solid rgba(240,192,0,.22)}
 .photo.mt{margin-top:28px}
 .photo.mb{margin-bottom:28px}
@@ -247,8 +282,8 @@ section.bleed{padding-left:0;padding-right:0}
   color:#fff;
   line-height:1.45;
 }
-.plans{display:grid;gap:22px;margin-top:28px;align-items:stretch}
-@media(min-width:820px){.plans{grid-template-columns:.85fr 1.15fr}}
+.plans{display:flex;justify-content:center;margin-top:28px}
+.plans-single .plan{width:100%;max-width:560px}
 .plan{
   background:var(--card);
   border:1px solid rgba(255,255,255,.08);
@@ -263,7 +298,6 @@ section.bleed{padding-left:0;padding-right:0}
   background:linear-gradient(180deg,#1F1A0A,#1A1A1A 40%);
   box-shadow:0 20px 60px rgba(240,192,0,.18);
 }
-@media(max-width:819px){.plan.best{order:-1}}
 .badge{
   position:absolute;
   top:-15px;
@@ -301,21 +335,6 @@ section.bleed{padding-left:0;padding-right:0}
 .plan li.n{color:#8A8A8A;text-decoration:line-through;text-decoration-color:rgba(220,38,38,.45)}
 .plan li.n:before{content:"–";position:absolute;left:6px;font-size:16px;top:0;text-decoration:none;color:#8A8A8A}
 .plan .btn{max-width:none;margin-top:auto}
-.plan.simple .btn{
-  background:transparent;
-  color:var(--dourado);
-  border:2px solid var(--dourado);
-  box-shadow:none;
-}
-.plan.simple .btn:hover{background:rgba(240,192,0,.12);box-shadow:none}
-.plan-note{
-  text-align:center;
-  margin-top:18px;
-  font-weight:700;
-  color:var(--dourado-suave);
-  font-size:15px;
-}
-
 /* —— Garantia —— */
 .guar{
   display:grid;

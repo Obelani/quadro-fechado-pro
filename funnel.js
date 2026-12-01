@@ -5,7 +5,6 @@
    substitua os placeholders pelas URLs completas.
    ===================================================== */
 var CHECKOUT = {
-  SIMPLES:  "#oferta",  // Pacote Simples R$ 10,00
   COMPLETO: "#oferta"   // Pacote Completo R$ 47,90
 };
 
@@ -20,7 +19,6 @@ var CHECKOUT = {
     "sck"
   ];
   var CHECKOUT_EVENTS = {
-    SIMPLES:  { value: 10.00, content_name: "Pacote Simples" },
     COMPLETO: { value: 47.90, content_name: "Pacote Completo" }
   };
 
@@ -57,6 +55,22 @@ var CHECKOUT = {
       });
     });
   });
+
+
+  var player = document.querySelector(".hero-player");
+  if (player) {
+    var video = player.querySelector("video");
+    var playBtn = player.querySelector(".hero-play");
+    if (video && playBtn) {
+      playBtn.addEventListener("click", function () {
+        video.muted = false;
+        video.setAttribute("controls", "");
+        player.classList.add("is-playing");
+        var p = video.play();
+        if (p && p.catch) p.catch(function () {});
+      });
+    }
+  }
 
   document.querySelectorAll('a[href="#oferta"]').forEach(function (a) {
     a.addEventListener("click", function (e) {
