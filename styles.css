@@ -145,9 +145,27 @@ section.bleed{padding-left:0;padding-right:0}
 .micro{font-size:13px;color:var(--mut);text-align:center;margin-top:10px}
 /* —— Fotos e artes —— */
 .photo{margin:0}
-.photo img,.hero-photo img{
+.photo img,.hero-photo img,.hero-photo video{
   border-radius:16px;
   box-shadow:0 18px 50px rgba(0,0,0,.45);
+}
+.hero-photo{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+.hero-photo video{
+  width:100%;
+  max-width:340px;
+  height:auto;
+  display:block;
+  background:#0A1020;
+  border:1px solid rgba(240,192,0,.22);
+  aspect-ratio:9/16;
+  object-fit:cover;
+}
+@media(min-width:860px){
+  .hero-photo video{max-width:360px}
 }
 .hero-photo img{border:1px solid rgba(240,192,0,.22)}
 .photo.mt{margin-top:28px}

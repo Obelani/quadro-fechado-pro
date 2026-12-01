@@ -35,7 +35,7 @@ O bloco do Pixel está comentado no `<head>` de `index.html`. Quando tiver o ID:
 
 1. troque `PIXEL_ID` pelo número do pixel;
 2. descomente o bloco;
-3. o `InitiateCheckout` (R$ 10,00 no Simples e R$ 27,90 no Completo) já dispara no `funnel.js` quando o link de checkout for uma URL `http(s)`.
+3. o `InitiateCheckout` (R$ 10,00 no Simples e R$ 47,90 no Completo) já dispara no `funnel.js` quando o link de checkout for uma URL `http(s)`.
 
 O evento de **Purchase** acontece no checkout da plataforma, não nesta página. Cole o mesmo ID do Pixel nas configurações do produto lá.
 

@@ -6,7 +6,7 @@
    ===================================================== */
 var CHECKOUT = {
   SIMPLES:  "#oferta",  // Pacote Simples R$ 10,00
-  COMPLETO: "#oferta"   // Pacote Completo R$ 27,90
+  COMPLETO: "#oferta"   // Pacote Completo R$ 47,90
 };
 
 (function () {
@@ -21,7 +21,7 @@ var CHECKOUT = {
   ];
   var CHECKOUT_EVENTS = {
     SIMPLES:  { value: 10.00, content_name: "Pacote Simples" },
-    COMPLETO: { value: 27.90, content_name: "Pacote Completo" }
+    COMPLETO: { value: 47.90, content_name: "Pacote Completo" }
   };
 
   function isHttpUrl(url) {
