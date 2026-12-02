@@ -247,6 +247,31 @@ section.bleed{padding-left:0;padding-right:0}
   to{transform:translateX(-50%)}
 }
 
+/* —— Depoimentos (WhatsApp) —— */
+.depo-carousel{
+  container-type:inline-size;
+  overflow:hidden;
+  margin-top:28px;
+  width:100%;
+}
+.depo-carousel .carousel-track{animation-duration:12s}
+.depo-carousel .carousel-set{align-items:flex-start}
+.depo-carousel .carousel-set figure{
+  aspect-ratio:auto;
+  height:auto;
+  background:#111;
+}
+.depo-carousel .carousel-set img{
+  width:100%;
+  height:auto;
+  object-fit:contain;
+}
+@media(max-width:759px){
+  .depo-carousel .carousel-set figure{width:calc((100cqw - 12px) / 2)}
+}
+.depo-carousel:hover .carousel-track{animation-play-state:paused}
+
+
 /* —— Duas opções —— */
 .options{display:grid;gap:20px;margin-top:24px}
 @media(min-width:820px){.options{grid-template-columns:1fr 1fr;align-items:stretch}}
