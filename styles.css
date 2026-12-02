@@ -254,7 +254,7 @@ section.bleed{padding-left:0;padding-right:0}
   margin-top:28px;
   width:100%;
 }
-.depo-carousel .carousel-track{animation-duration:12s}
+.depo-carousel .carousel-track{animation-duration:10s}
 .depo-carousel .carousel-set{align-items:flex-start}
 .depo-carousel .carousel-set figure{
   aspect-ratio:auto;
