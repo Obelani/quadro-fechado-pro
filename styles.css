@@ -438,3 +438,6 @@ footer{
 }
 .after-plans{margin-top:28px}
 .after-faixa{margin-top:36px}
+
+/* aviso: não é assinatura */
+.nosub{margin:10px auto 4px;max-width:360px;padding:9px 12px;border-radius:10px;background:#e9f9ee;border:1px solid #2fa65a;color:#145c2e;font-size:.95rem;font-weight:700;line-height:1.35;text-align:center}
