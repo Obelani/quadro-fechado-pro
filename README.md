@@ -1,6 +1,6 @@
-# Quadro Fechado Pro
+# Eletricista de Elite
 
-Página de vendas do **Quadro Fechado Pro**: monte o quadro, mostre ao cliente e feche a obra antes de pegar na ferramenta. Mercado Brasil, copy em pt-BR.
+Página de vendas do **Eletricista de Elite**: monte o quadro, mostre ao cliente e feche a obra antes de pegar na ferramenta. Mercado Brasil, copy em pt-BR.
 
 Site estático (HTML, CSS e JS). Ainda não publicado — o repositório e o deploy na Vercel ficam pendentes da confirmação do Otávio.
 

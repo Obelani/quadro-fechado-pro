@@ -90,18 +90,14 @@ section.bleed{padding-left:0;padding-right:0}
     row-gap:20px;
   }
 }
-.eyebrow{
-  display:inline-block;
-  font-family:var(--display);
-  font-size:13px;
-  letter-spacing:.16em;
-  text-transform:uppercase;
-  color:var(--dourado);
-  border:1px solid rgba(240,192,0,.45);
-  border-radius:99px;
-  padding:6px 14px;
-  margin-bottom:16px;
-  font-weight:600;
+.brand{margin:0 0 18px}
+.brand img{
+  width:min(100%,280px);
+  height:auto;
+  display:block;
+}
+@media(min-width:860px){
+  .brand img{width:340px}
 }
 .hero p.sub{font-size:17px;color:#D4D4D4;margin:14px 0 0;text-transform:none;line-height:1.6}
 .devices{
