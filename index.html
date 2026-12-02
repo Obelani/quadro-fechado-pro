@@ -12,14 +12,15 @@
 <meta property="og:locale" content="pt_BR">
 <meta name="theme-color" content="#0B0B0B">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preload" as="image" href="img/hero-poster.webp" type="image/webp">
+<!-- Preload para carregamento otimizado -->
+<link rel="preconnect" href="https://play.tynk.ai">
+<link rel="dns-prefetch" href="https://play.tynk.ai">
+<link rel="prerender" href="https://play.tynk.ai/p/aecede19-d24e-4d8e-8cf1-29b3b67de758">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
-<!--
-  Meta Pixel — cole o ID no lugar de PIXEL_ID e descomente este bloco
-  quando for rodar anúncio. O InitiateCheckout já está preparado no funnel.js.
+<!-- Meta Pixel Code -->
 <script>
 !function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -29,13 +30,13 @@ n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];
 s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', 'PIXEL_ID');
+fbq('init', '2638318616608257');
 fbq('track', 'PageView');
 </script>
 <noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=PIXEL_ID&ev=PageView&noscript=1"
+src="https://www.facebook.com/tr?id=2638318616608257&ev=PageView&noscript=1"
 /></noscript>
--->
+<!-- End Meta Pixel Code -->
 </head>
 <body>
 
@@ -55,14 +56,13 @@ src="https://www.facebook.com/tr?id=PIXEL_ID&ev=PageView&noscript=1"
       <p class="sub">Pare de perder serviço para croqui no papel. Monte quadros elétricos profissionais pelo celular, sem AutoCAD, e deixe o cliente ver exatamente o que está pagando.</p>
     </div>
     <figure class="hero-photo">
-      <div class="hero-player">
-        <video class="hero-video" playsinline preload="metadata" poster="img/hero-poster.webp" width="720" height="1280" aria-label="Eletricista apresentando o projeto do quadro elétrico no notebook e no celular">
-          <source src="img/hero-montador.mp4" type="video/mp4">
-          <img src="img/img-01-hero-eletricista.webp" width="1024" height="1024" alt="Eletricista apresentando o projeto do quadro elétrico no notebook e no celular">
-        </video>
-        <button type="button" class="hero-play" aria-label="Reproduzir vídeo com som">
-          <span class="hero-play-icon" aria-hidden="true"></span>
-        </button>
+      <div class="hero-embed">
+        <iframe
+          src="https://play.tynk.ai/p/aecede19-d24e-4d8e-8cf1-29b3b67de758"
+          style="width: 100%; aspect-ratio: 9/16; border: 0; display: block;"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen>
+        </iframe>
       </div>
     </figure>
     <div class="hero-cta">
@@ -101,46 +101,91 @@ src="https://www.facebook.com/tr?id=PIXEL_ID&ev=PageView&noscript=1"
 <section>
   <div class="wrap">
     <h2>Olha o que o seu cliente vai ver ANTES de você furar a primeira parede:</h2>
-    <div class="gallery">
-      <figure>
-        <img src="img/img-04-quadro-distribuicao.webp" width="1350" height="1765" alt="Projeto realista de quadro de distribuição elétrica" loading="lazy">
-      </figure>
-      <figure>
-        <img src="img/img-05-quadro-residencial.webp" width="1080" height="1920" alt="Projeto realista de quadro elétrico residencial" loading="lazy">
-      </figure>
-      <figure>
-        <img src="img/img-06-painel-industrial.webp" width="1080" height="1920" alt="Projeto realista de painel elétrico industrial" loading="lazy">
-      </figure>
-      <figure>
-        <img src="img/img-07-dps-barramento.webp" width="1200" height="1703" alt="Projeto realista de quadro com DPS e barramento" loading="lazy">
-      </figure>
-      <figure>
-        <img src="img/img-08-painel-comando.webp" width="1080" height="1920" alt="Projeto realista de painel de comando" loading="lazy">
-      </figure>
-      <figure>
-        <img src="img/img-09-porta-ihm.webp" width="1080" height="1920" alt="Projeto realista de painel com porta e IHM" loading="lazy">
-      </figure>
-      <figure>
-        <img src="img/img-10-painel-forca.webp" width="1080" height="1080" alt="Projeto realista de painel de força" loading="lazy">
-      </figure>
-      <figure>
-        <img src="img/img-11-comando-motor.webp" width="1080" height="1920" alt="Projeto realista de quadro de comando de motor" loading="lazy">
-      </figure>
-      <figure>
-        <img src="img/img-12-protecoes-tomada.webp" width="1080" height="1920" alt="Projeto realista de quadro com proteções e tomada" loading="lazy">
-      </figure>
-      <figure>
-        <img src="img/img-13-carregador-veicular.webp" width="1080" height="1920" alt="Projeto realista de quadro para carregador veicular" loading="lazy">
-      </figure>
-      <figure>
-        <img src="img/img-14-caixa-passagem.webp" width="1080" height="1920" alt="Projeto realista de caixa de passagem" loading="lazy">
-      </figure>
-      <figure>
-        <img src="img/img-15-folha-apresentacao.webp" width="1200" height="2133" alt="Folha de apresentação do projeto elétrico com o quadro e o carimbo do cliente" loading="lazy">
-      </figure>
-      <figure class="span-2">
-        <img src="img/img-16-notebook-celular.webp" width="1600" height="1086" alt="Projeto do quadro elétrico exibido em um notebook e em um celular" loading="lazy">
-      </figure>
+    <div class="gallery" role="region" aria-label="Modelos de quadros elétricos">
+      <div class="carousel-track">
+        <div class="carousel-set">
+          <figure>
+            <img src="img/img-04-quadro-distribuicao.webp" width="1350" height="1765" alt="Projeto realista de quadro de distribuição elétrica" loading="eager">
+          </figure>
+          <figure>
+            <img src="img/img-05-quadro-residencial.webp" width="1080" height="1920" alt="Projeto realista de quadro elétrico residencial" loading="eager">
+          </figure>
+          <figure>
+            <img src="img/img-06-painel-industrial.webp" width="1080" height="1920" alt="Projeto realista de painel elétrico industrial" loading="eager">
+          </figure>
+          <figure>
+            <img src="img/img-07-dps-barramento.webp" width="1200" height="1703" alt="Projeto realista de quadro com DPS e barramento" loading="lazy">
+          </figure>
+          <figure>
+            <img src="img/img-08-painel-comando.webp" width="1080" height="1920" alt="Projeto realista de painel de comando" loading="lazy">
+          </figure>
+          <figure>
+            <img src="img/img-09-porta-ihm.webp" width="1080" height="1920" alt="Projeto realista de painel com porta e IHM" loading="lazy">
+          </figure>
+          <figure>
+            <img src="img/img-10-painel-forca.webp" width="1080" height="1080" alt="Projeto realista de painel de força" loading="lazy">
+          </figure>
+          <figure>
+            <img src="img/img-11-comando-motor.webp" width="1080" height="1920" alt="Projeto realista de quadro de comando de motor" loading="lazy">
+          </figure>
+          <figure>
+            <img src="img/img-12-protecoes-tomada.webp" width="1080" height="1920" alt="Projeto realista de quadro com proteções e tomada" loading="lazy">
+          </figure>
+          <figure>
+            <img src="img/img-13-carregador-veicular.webp" width="1080" height="1920" alt="Projeto realista de quadro para carregador veicular" loading="lazy">
+          </figure>
+          <figure>
+            <img src="img/img-14-caixa-passagem.webp" width="1080" height="1920" alt="Projeto realista de caixa de passagem" loading="lazy">
+          </figure>
+          <figure>
+            <img src="img/img-15-folha-apresentacao.webp" width="1200" height="2133" alt="Folha de apresentação do projeto elétrico com o quadro e o carimbo do cliente" loading="lazy">
+          </figure>
+          <figure>
+            <img src="img/img-16-notebook-celular.webp" width="1600" height="1086" alt="Projeto do quadro elétrico exibido em um notebook e em um celular" loading="lazy">
+          </figure>
+        </div>
+        <div class="carousel-set" aria-hidden="true">
+          <figure>
+            <img src="img/img-04-quadro-distribuicao.webp" width="1350" height="1765" alt="" loading="lazy">
+          </figure>
+          <figure>
+            <img src="img/img-05-quadro-residencial.webp" width="1080" height="1920" alt="" loading="lazy">
+          </figure>
+          <figure>
+            <img src="img/img-06-painel-industrial.webp" width="1080" height="1920" alt="" loading="lazy">
+          </figure>
+          <figure>
+            <img src="img/img-07-dps-barramento.webp" width="1200" height="1703" alt="" loading="lazy">
+          </figure>
+          <figure>
+            <img src="img/img-08-painel-comando.webp" width="1080" height="1920" alt="" loading="lazy">
+          </figure>
+          <figure>
+            <img src="img/img-09-porta-ihm.webp" width="1080" height="1920" alt="" loading="lazy">
+          </figure>
+          <figure>
+            <img src="img/img-10-painel-forca.webp" width="1080" height="1080" alt="" loading="lazy">
+          </figure>
+          <figure>
+            <img src="img/img-11-comando-motor.webp" width="1080" height="1920" alt="" loading="lazy">
+          </figure>
+          <figure>
+            <img src="img/img-12-protecoes-tomada.webp" width="1080" height="1920" alt="" loading="lazy">
+          </figure>
+          <figure>
+            <img src="img/img-13-carregador-veicular.webp" width="1080" height="1920" alt="" loading="lazy">
+          </figure>
+          <figure>
+            <img src="img/img-14-caixa-passagem.webp" width="1080" height="1920" alt="" loading="lazy">
+          </figure>
+          <figure>
+            <img src="img/img-15-folha-apresentacao.webp" width="1200" height="2133" alt="" loading="lazy">
+          </figure>
+          <figure>
+            <img src="img/img-16-notebook-celular.webp" width="1600" height="1086" alt="" loading="lazy">
+          </figure>
+        </div>
+      </div>
     </div>
     <ul class="legend">
       <li>Residencial, comercial, industrial, comando, solar e carregador veicular</li>
@@ -186,7 +231,7 @@ src="https://www.facebook.com/tr?id=PIXEL_ID&ev=PageView&noscript=1"
 <section id="oferta">
   <div class="wrap">
     <figure class="art mid">
-      <img src="img/img-20-stack-oferta.webp" width="1024" height="1280" alt="Lista: mais de 2.000 componentes, 120 modelos, funciona no celular, aulas, atualizações, acesso vitalício e 7 dias de garantia" loading="lazy">
+      <img src="img/img-20-stack-oferta.webp" width="1024" height="1280" alt="Lista: mais de 1.000 componentes, 120 modelos, funciona no celular, aulas, atualizações, acesso vitalício e 7 dias de garantia" loading="lazy">
     </figure>
     <figure class="art mid mt mb">
       <img src="img/img-21-bonus-completo.webp" width="1200" height="1200" alt="Quatro bônus só no pacote Completo: Guia DPS, Planilha de Orçamento, Contrato + Proposta e Checklist de Entrega" loading="lazy">
@@ -198,7 +243,7 @@ src="https://www.facebook.com/tr?id=PIXEL_ID&ev=PageView&noscript=1"
         <p class="pr"><s>De R$ 297,00</s><strong>R$ 47,90</strong></p>
         <p class="once">pagamento único · acesso vitalício</p>
         <ul>
-          <li class="y">+2.000 componentes prontos para arrastar</li>
+          <li class="y">+1.000 componentes prontos para arrastar</li>
           <li class="y">120 modelos de quadros: residencial, comercial, industrial, comando, solar e carregador veicular</li>
           <li class="y">Folha de apresentação com o seu nome e o do cliente</li>
           <li class="y">Aulas passo a passo em vídeo</li>
@@ -231,7 +276,7 @@ src="https://www.facebook.com/tr?id=PIXEL_ID&ev=PageView&noscript=1"
   </figure>
   <div class="wrap after-faixa">
     <figure class="art mid">
-      <img src="img/img-20-stack-oferta.webp" width="1024" height="1280" alt="Lista: mais de 2.000 componentes, 120 modelos, funciona no celular, aulas, atualizações, acesso vitalício e 7 dias de garantia" loading="lazy">
+      <img src="img/img-20-stack-oferta.webp" width="1024" height="1280" alt="Lista: mais de 1.000 componentes, 120 modelos, funciona no celular, aulas, atualizações, acesso vitalício e 7 dias de garantia" loading="lazy">
     </figure>
     <figure class="art mid mt mb">
       <img src="img/img-21-bonus-completo.webp" width="1200" height="1200" alt="Quatro bônus só no pacote Completo: Guia DPS, Planilha de Orçamento, Contrato + Proposta e Checklist de Entrega" loading="lazy">
@@ -242,7 +287,7 @@ src="https://www.facebook.com/tr?id=PIXEL_ID&ev=PageView&noscript=1"
         <p class="pr"><s>De R$ 297,00</s><strong>R$ 47,90</strong></p>
         <p class="once">pagamento único · acesso vitalício</p>
         <ul>
-          <li class="y">+2.000 componentes prontos para arrastar</li>
+          <li class="y">+1.000 componentes prontos para arrastar</li>
           <li class="y">120 modelos de quadros: residencial, comercial, industrial, comando, solar e carregador veicular</li>
           <li class="y">Folha de apresentação com o seu nome e o do cliente</li>
           <li class="y">Aulas passo a passo em vídeo</li>

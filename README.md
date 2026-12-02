@@ -29,13 +29,11 @@ var CHECKOUT = {
 
 ## Meta Pixel
 
-O bloco do Pixel está comentado no `<head>` de `index.html`. Quando tiver o ID:
+O Pixel `2638318616608257` está instalado no `<head>` de `index.html` com o script oficial (`fbevents.js`), `fbq('init')`, `PageView` e o fallback `<noscript>`.
 
-1. troque `PIXEL_ID` pelo número do pixel;
-2. descomente o bloco;
-3. o `InitiateCheckout` (R$ 47,90 no Completo) já dispara no `funnel.js` quando o link de checkout for uma URL `http(s)`.
+O `InitiateCheckout` (valor 47.90, moeda BRL, Pacote Completo) dispara no `funnel.js` no clique do botão de checkout, quando o link for uma URL `http(s)`.
 
-O evento de **Purchase** acontece no checkout da plataforma, não nesta página. Cole o mesmo ID do Pixel nas configurações do produto lá.
+O evento de **Purchase** acontece no checkout da plataforma, não nesta página. O mesmo ID do Pixel deve estar nas configurações do produto lá.
 
 ## O que esta página não tem
 
