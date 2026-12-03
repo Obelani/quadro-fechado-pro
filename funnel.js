@@ -67,3 +67,23 @@ var CHECKOUT = {
     });
   });
 })();
+
+/* Carrosséis: botões anterior/próximo (rolagem por toque já funciona sem JS) */
+(function () {
+  document.querySelectorAll("[data-carousel]").forEach(function (c) {
+    var vp = c.querySelector(".carousel-viewport");
+    if (!vp) return;
+    function step() {
+      var f = vp.querySelector("figure");
+      return f ? f.getBoundingClientRect().width + 16 : vp.clientWidth * 0.8;
+    }
+    c.querySelector(".prev").addEventListener("click", function () {
+      vp.scrollBy({ left: -step() * 2, behavior: "smooth" });
+    });
+    c.querySelector(".next").addEventListener("click", function () {
+      var end = vp.scrollLeft + vp.clientWidth >= vp.scrollWidth - 4;
+      if (end) vp.scrollTo({ left: 0, behavior: "smooth" });
+      else vp.scrollBy({ left: step() * 2, behavior: "smooth" });
+    });
+  });
+})();
