@@ -68,22 +68,91 @@ var CHECKOUT = {
   });
 })();
 
-/* Carrosséis: botões anterior/próximo (rolagem por toque já funciona sem JS) */
+/* Carrosséis automáticos: movimento contínuo e suave, sem emenda.
+   Pausa com o mouse em cima, aceita arrastar (dedo ou mouse) e botões. */
 (function () {
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var SPEED = reduce ? 0 : 42; // px por segundo
+
   document.querySelectorAll("[data-carousel]").forEach(function (c) {
     var vp = c.querySelector(".carousel-viewport");
     if (!vp) return;
+
+    var track = document.createElement("div");
+    track.className = "carousel-track";
+    Array.prototype.slice.call(vp.children).forEach(function (el) { track.appendChild(el); });
+    var originals = Array.prototype.slice.call(track.children);
+    originals.forEach(function (el) {
+      var cl = el.cloneNode(true);
+      cl.setAttribute("aria-hidden", "true");
+      var im = cl.querySelector("img");
+      if (im) { im.alt = ""; im.loading = "lazy"; }
+      track.appendChild(cl);
+    });
+    vp.appendChild(track);
+
+    var pos = 0, loopW = 0, last = 0;
+    var hover = false, dragging = false, resumeAt = 0;
+    var startX = 0, startPos = 0, tween = null;
+
+    function measure() {
+      var kids = track.children;
+      loopW = kids[originals.length].offsetLeft - kids[0].offsetLeft;
+    }
+    function wrap() {
+      if (loopW <= 0) return;
+      pos = ((pos % loopW) + loopW) % loopW;
+    }
     function step() {
-      var f = vp.querySelector("figure");
+      var f = track.children[0];
       return f ? f.getBoundingClientRect().width + 16 : vp.clientWidth * 0.8;
     }
-    c.querySelector(".prev").addEventListener("click", function () {
-      vp.scrollBy({ left: -step() * 2, behavior: "smooth" });
+    function frame(t) {
+      var dt = Math.min((t - last) / 1000, 0.1);
+      last = t;
+      if (!loopW) measure();
+      if (tween) {
+        var p = Math.min((t - tween.t0) / 600, 1);
+        var e = 1 - Math.pow(1 - p, 3);
+        pos = tween.from + (tween.to - tween.from) * e;
+        if (p >= 1) { tween = null; resumeAt = t + 1200; }
+      } else if (!dragging && !hover && t >= resumeAt) {
+        pos += SPEED * dt;
+      }
+      wrap();
+      track.style.transform = "translate3d(" + (-pos).toFixed(2) + "px,0,0)";
+      requestAnimationFrame(frame);
+    }
+
+    vp.addEventListener("pointerenter", function (e) { if (e.pointerType === "mouse") hover = true; });
+    vp.addEventListener("pointerleave", function (e) { if (e.pointerType === "mouse") hover = false; });
+    vp.addEventListener("pointerdown", function (e) {
+      dragging = true; tween = null;
+      startX = e.clientX; startPos = pos;
+      vp.classList.add("dragging");
+      if (vp.setPointerCapture) vp.setPointerCapture(e.pointerId);
     });
-    c.querySelector(".next").addEventListener("click", function () {
-      var end = vp.scrollLeft + vp.clientWidth >= vp.scrollWidth - 4;
-      if (end) vp.scrollTo({ left: 0, behavior: "smooth" });
-      else vp.scrollBy({ left: step() * 2, behavior: "smooth" });
+    vp.addEventListener("pointermove", function (e) {
+      if (!dragging) return;
+      pos = startPos - (e.clientX - startX);
     });
+    function endDrag() {
+      if (!dragging) return;
+      dragging = false;
+      vp.classList.remove("dragging");
+      resumeAt = performance.now() + 1500;
+    }
+    vp.addEventListener("pointerup", endDrag);
+    vp.addEventListener("pointercancel", endDrag);
+
+    function go(dir) {
+      wrap();
+      tween = { from: pos, to: pos + dir * step() * 2, t0: performance.now() };
+    }
+    c.querySelector(".prev").addEventListener("click", function () { go(-1); });
+    c.querySelector(".next").addEventListener("click", function () { go(1); });
+    window.addEventListener("resize", function () { loopW = 0; });
+
+    requestAnimationFrame(function (t) { last = t; requestAnimationFrame(frame); });
   });
 })();
