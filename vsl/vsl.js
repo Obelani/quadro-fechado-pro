@@ -12,7 +12,7 @@
      ?debug=1   mostra um painel com os eventos
    ===================================================== */
 (function () {
-  var DELAY = 106;        // 1:46
+  var DELAY = 110;        // 1:50
   var FALLBACK = 150;     // se o play não for detectado, revela após 2:30 na página
   var KEY = "vsl_revealed_v1";
 
