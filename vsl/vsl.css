@@ -1,0 +1,75 @@
+/* Página VSL — complementa /styles.css */
+.locked .reveal{display:none}
+.reveal-in{animation:revealIn .7s ease both}
+@keyframes revealIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.reveal-in{animation:none}}
+
+.vsl-hero{
+  background:
+    radial-gradient(ellipse 70% 45% at 50% 0%,rgba(240,192,0,.16),transparent 60%),
+    linear-gradient(180deg,#111 0%,var(--preto) 100%);
+  padding:22px 0 44px;
+  border-bottom:1px solid var(--linha);
+  text-align:center;
+}
+.vsl-wrap{max-width:720px}
+.vsl-hero .brand{margin:0 0 14px;display:flex;justify-content:center}
+.vsl-hero .brand img{width:min(60%,210px)}
+.kicker{
+  display:inline-block;
+  background:var(--alerta);
+  color:#fff;
+  font-weight:800;
+  font-size:12px;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  padding:5px 12px;
+  border-radius:6px;
+  margin-bottom:12px;
+}
+.vsl-hero h1{font-size:clamp(28px,7.4vw,52px);line-height:1.1}
+.vsl-hero .sub{font-size:clamp(16px,3.6vw,19px);color:#D4D4D4;margin:14px auto 0;max-width:580px;line-height:1.5}
+.vsl-hero .sub strong{color:#fff}
+
+.vsl-box{
+  width:100%;
+  max-width:380px;
+  margin:22px auto 0;
+  border-radius:16px;
+  overflow:hidden;
+  border:1px solid rgba(240,192,0,.35);
+  box-shadow:0 18px 60px rgba(240,192,0,.14),0 18px 50px rgba(0,0,0,.5);
+  background:#0A1020;
+}
+.vsl-box iframe{vertical-align:top}
+.play-hint{
+  margin-top:14px;
+  font-size:14px;
+  font-weight:700;
+  color:var(--dourado);
+  animation:pulse 1.6s ease-in-out infinite;
+}
+.play-hint.gone{display:none}
+@keyframes pulse{50%{opacity:.45}}
+@media(prefers-reduced-motion:reduce){.play-hint{animation:none}}
+
+.vsl-offer{max-width:440px;margin:30px auto 0;padding:0 4px}
+.vo-old{color:#9A9A9A;font-size:15px;font-weight:500}
+.vo-price{
+  font-family:var(--sans);
+  font-weight:800;
+  font-size:clamp(52px,14vw,72px);
+  line-height:1.05;
+  letter-spacing:-.03em;
+  color:var(--dourado);
+  margin:2px 0 4px;
+}
+.vo-once{font-size:13px;color:var(--mut);margin-bottom:16px}
+.vsl-offer .btn{max-width:none;font-size:18px;padding:20px 22px}
+
+.debug{
+  position:fixed;left:8px;bottom:8px;z-index:999;
+  background:rgba(0,0,0,.85);color:#7CFC7C;
+  font:11px/1.4 monospace;padding:8px 10px;border-radius:8px;
+  max-width:92vw;white-space:pre-wrap;
+}
