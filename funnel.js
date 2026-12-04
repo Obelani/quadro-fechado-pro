@@ -18,10 +18,6 @@ var CHECKOUT = {
     "src",
     "sck"
   ];
-  var CHECKOUT_EVENTS = {
-    COMPLETO: { value: 47.90, content_name: "Pacote Completo" }
-  };
-
   function isHttpUrl(url) {
     return /^https?:\/\//i.test(url);
   }
@@ -43,17 +39,8 @@ var CHECKOUT = {
     var key = a.getAttribute("data-checkout");
     var url = withUtm(CHECKOUT[key] || "#oferta");
     a.setAttribute("href", url);
-    a.addEventListener("click", function () {
-      if (typeof fbq !== "function") return;
-      if (!isHttpUrl(url)) return;
-      var ev = CHECKOUT_EVENTS[key];
-      if (!ev) return;
-      fbq("track", "InitiateCheckout", {
-        value: ev.value,
-        currency: "BRL",
-        content_name: ev.content_name
-      });
-    });
+    // InitiateCheckout NÃO é disparado aqui: o checkout já dispara ao abrir,
+    // e disparar nos dois lugares contava cada pessoa duas vezes.
   });
 
   document.querySelectorAll('a[href="#oferta"]').forEach(function (a) {
