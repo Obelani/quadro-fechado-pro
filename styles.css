@@ -493,3 +493,14 @@ footer{padding-bottom:96px}
 .riscado:before,.riscado:after{content:"";position:absolute;left:50%;top:50%;width:112%;height:4px;border-radius:4px;background:#E11D1D;box-shadow:0 0 0 1px rgba(255,255,255,.8);z-index:2;opacity:.92}
 .riscado:before{transform:translate(-50%,-50%) rotate(38deg)}
 .riscado:after{transform:translate(-50%,-50%) rotate(-38deg)}
+
+/* Vídeo tutorial do app */
+.tutorial{max-width:360px;margin:30px auto 0;text-align:center}
+.tutorial figcaption{font-weight:800;font-size:20px;line-height:1.35;margin-bottom:14px}
+.tutorial .destaque{display:inline-block;margin-top:8px;background:var(--dourado);color:#111;font-family:var(--display);font-size:34px;line-height:1.2;letter-spacing:.04em;padding:4px 20px;border-radius:10px}
+.tutorial video{display:block;width:100%;height:auto;aspect-ratio:9/16;border-radius:18px;border:1px solid rgba(240,192,0,.35);box-shadow:0 18px 50px rgba(0,0,0,.45);background:#0A1020}
+.tipos{max-width:640px;margin:28px auto 0;text-align:center}
+.tipos p{font-size:21px;font-weight:700;line-height:1.4;margin-bottom:16px}
+.tipos p strong{color:var(--dourado)}
+.tipos ul{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.tipos li{background:var(--card);border:1.5px solid rgba(240,192,0,.55);border-radius:12px;padding:12px 16px;font-size:18px;font-weight:800}
