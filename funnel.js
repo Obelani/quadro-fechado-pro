@@ -143,16 +143,3 @@ var CHECKOUT = {
     requestAnimationFrame(function (t) { last = t; requestAnimationFrame(frame); });
   });
 })();
-
-/* Botão do WhatsApp: só aparece depois que o hero sai da tela */
-(function () {
-  var wa = document.querySelector(".wa-float");
-  var hero = document.querySelector(".hero");
-  if (!wa || !hero) return;
-  function update() {
-    wa.classList.toggle("show", hero.getBoundingClientRect().bottom <= 80);
-  }
-  window.addEventListener("scroll", update, { passive: true });
-  window.addEventListener("resize", update);
-  update();
-})();
